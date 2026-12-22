@@ -52,6 +52,14 @@ input:focus {
     background-color: #183b56;
 }
 
+h3 {
+    font-weight: bold;
+}
+
+span {
+    font-weight: normal;
+}
+
 .copy {
     border: none;
     border-radius: 4px;
